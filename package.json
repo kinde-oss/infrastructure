@@ -33,5 +33,5 @@
     "prettier": "3.9.10",
     "vite-plugin-dts": "^5.1.2"
   },
-  "packageManager": "pnpm@12.18.0"
+  "packageManager": "pnpm@12.23.0"
 }
