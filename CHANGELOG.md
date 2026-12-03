@@ -1,7 +1,20 @@
 # Changelog
 
 
-## 0.12.0...main
+## 0.12.0...0.12.1
+
+[compare changes](https://github.com/kinde-oss/infrastructure/compare/0.12.0...0.12.1)
+
+### 🏡 Chore
+
+- Regen pnpm-lock file ([d51829d](https://github.com/kinde-oss/infrastructure/commit/d51829d))
+- Regen lockfile ([cd62fa0](https://github.com/kinde-oss/infrastructure/commit/cd62fa0))
+
+### ❤️ Contributors
+
+- Koosha Owji <koosha.owji@gmail.com>
+
+## 0.11.1...0.12.0
 
 [compare changes](https://github.com/kinde-oss/infrastructure/compare/0.11.1...0.12.0)
 
